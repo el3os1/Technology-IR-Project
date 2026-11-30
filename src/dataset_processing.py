@@ -21,7 +21,7 @@ DOCS = {
     "d10": "machine learning models improve machine learning applications research data systems",
 }
 OUT = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.join(OUT, "dataset")
+DATA = os.path.join(OUT, "data")
 
 def create_files():
     os.makedirs(DATA, exist_ok=True)
